@@ -1,0 +1,4 @@
+[console_scripts]
+baidu_asr_node = ai_robot.baidu_asr_node:main
+llm_node = ai_robot.llm_node:main
+tts_node = ai_robot.tts_node:main

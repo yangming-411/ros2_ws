@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from audio_msgs/msg/AudioData.msg
+// generated code does not contain a copyright notice
+
+
+module audio_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "AudioData.msg")
+    struct AudioData {
+      @verbatim (language="comment", text=
+        "采样率 (Hz)")
+      uint32 sample_rate;
+
+      @verbatim (language="comment", text=
+        "声道数")
+      uint8 channels;
+
+      @verbatim (language="comment", text=
+        "位深度 (例如: 16 for int16)")
+      uint8 bit_depth;
+
+      @verbatim (language="comment", text=
+        "音频数据 (字节数组)")
+      sequence<uint8> data;
+    };
+  };
+};

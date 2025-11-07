@@ -1,0 +1,21 @@
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[31mCMake Error at CMakeLists.txt:11 (find_package):
+  By not providing "Findaudio_record.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "audio_record", but CMake did not find one.
+
+  Could not find a package configuration file provided by "audio_record" with
+  any of the following names:
+
+    audio_recordConfig.cmake
+    audio_record-config.cmake
+
+  Add the installation prefix of "audio_record" to CMAKE_PREFIX_PATH or set
+  "audio_record_DIR" to a directory containing one of the above files.  If
+  "audio_record" provides a separate development package or SDK, be sure it
+  has been installed.
+
+[0m
+-- Configuring incomplete, errors occurred!
+See also "/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/CMakeOutput.log".
+gmake: *** [Makefile:226：cmake_check_build_system] 错误 1

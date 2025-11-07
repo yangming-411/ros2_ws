@@ -1,0 +1,18 @@
+running egg_info
+writing ../../build/baidu_asr/baidu_asr.egg-info/PKG-INFO
+writing dependency_links to ../../build/baidu_asr/baidu_asr.egg-info/dependency_links.txt
+writing entry points to ../../build/baidu_asr/baidu_asr.egg-info/entry_points.txt
+writing requirements to ../../build/baidu_asr/baidu_asr.egg-info/requires.txt
+writing top-level names to ../../build/baidu_asr/baidu_asr.egg-info/top_level.txt
+reading manifest file '../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt'
+writing manifest file '../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt'
+running build
+running build_py
+copying baidu_asr/__init__.py -> /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr
+copying baidu_asr/baidu_asr_node.py -> /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr
+running install
+running install_lib
+running install_data
+copying resource/baidu_asr -> /home/bao/ros2_ws/install/baidu_asr/share/ament_index/resource_index/packages
+copying package.xml -> /home/bao/ros2_ws/install/baidu_asr/share/baidu_asr
+creating /home/bao/ros2_ws/install/baidu_asr/share/baidu_asr/launch

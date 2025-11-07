@@ -1,0 +1,6 @@
+{
+  "package_name": "audio_msgs",
+  "non_idl_tuples": [
+    "/home/bao/ros2_ws/src/audio_msgs:msg/AudioData.msg"
+  ]
+}

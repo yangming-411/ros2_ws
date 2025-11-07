@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>audio_system_bringup</name>
+  <version>0.0.1</version>
+  <!-- 明确功能：总启动入口，协调3个子包 + 机器人端音频节点 -->
+  <description>音频系统总启动包，集成百度ASR、LLM、TTS及机器人端音频采集/播放</description>
+  <maintainer email="bao@example.com">bao</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- CMake构建工具（启动包推荐，兼容launch文件） -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 依赖3个子服务包 -->
+  <depend>baidu_asr</depend>
+  <depend>llm_service</depend>
+  <depend>tts_service</depend>
+
+  <!-- 依赖机器人端音频包（假设存在，需与实际包名一致） -->
+  <depend>audio_record</depend>  <!-- 音频采集包 -->
+  <depend>audio_play</depend>    <!-- 音频播放包 -->
+
+  <!-- 测试依赖（代码检查） -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <!-- 声明CMake构建类型（必须） -->
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

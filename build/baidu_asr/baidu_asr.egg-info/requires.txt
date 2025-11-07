@@ -1,0 +1,9 @@
+setuptools
+rclpy
+audio_msgs
+std_msgs
+numpy
+baidu-aip
+
+[test]
+pytest

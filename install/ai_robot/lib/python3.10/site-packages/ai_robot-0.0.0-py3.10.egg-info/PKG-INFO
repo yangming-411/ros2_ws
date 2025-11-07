@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: ai_robot
+Version: 0.0.0
+Summary: AI语音助手主包（包含ASR、LLM、TTS节点）
+Maintainer: bao
+Maintainer-email: bao@todo.todo
+License: TODO: License declaration
+Requires-Dist: setuptools
+Requires-Dist: rclpy
+Requires-Dist: audio_msgs
+Requires-Dist: baidu-aip
+Requires-Dist: requests
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

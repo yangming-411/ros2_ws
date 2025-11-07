@@ -1,0 +1,35 @@
+[1.337s] Invoking command in '/home/bao/ros2_ws/src/llm_service': PYTHONPATH=/home/bao/ros2_ws/build/llm_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/llm_service build --build-base /home/bao/ros2_ws/build/llm_service/build install --record /home/bao/ros2_ws/build/llm_service/install.log --single-version-externally-managed install_data
+[1.483s] /home/bao/ros2_venv/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.483s]   warnings.warn(msg)
+[1.578s] running egg_info
+[1.598s] creating ../../build/llm_service/llm_service.egg-info
+[1.598s] writing ../../build/llm_service/llm_service.egg-info/PKG-INFO
+[1.602s] writing dependency_links to ../../build/llm_service/llm_service.egg-info/dependency_links.txt
+[1.602s] writing entry points to ../../build/llm_service/llm_service.egg-info/entry_points.txt
+[1.606s] writing requirements to ../../build/llm_service/llm_service.egg-info/requires.txt
+[1.606s] writing top-level names to ../../build/llm_service/llm_service.egg-info/top_level.txt
+[1.606s] writing manifest file '../../build/llm_service/llm_service.egg-info/SOURCES.txt'
+[1.686s] reading manifest file '../../build/llm_service/llm_service.egg-info/SOURCES.txt'
+[1.687s] writing manifest file '../../build/llm_service/llm_service.egg-info/SOURCES.txt'
+[1.692s] running build
+[1.692s] running build_py
+[1.692s] creating /home/bao/ros2_ws/build/llm_service/build/lib/llm_service
+[1.692s] copying llm_service/llm_node.py -> /home/bao/ros2_ws/build/llm_service/build/lib/llm_service
+[1.693s] copying llm_service/__init__.py -> /home/bao/ros2_ws/build/llm_service/build/lib/llm_service
+[1.693s] running install
+[1.702s] running install_lib
+[1.746s] creating /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service
+[1.746s] copying /home/bao/ros2_ws/build/llm_service/build/lib/llm_service/llm_node.py -> /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service
+[1.746s] copying /home/bao/ros2_ws/build/llm_service/build/lib/llm_service/__init__.py -> /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service
+[1.746s] byte-compiling /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service/llm_node.py to llm_node.cpython-310.pyc
+[1.751s] byte-compiling /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service/__init__.py to __init__.cpython-310.pyc
+[1.751s] running install_data
+[1.752s] creating /home/bao/ros2_ws/install/llm_service/share/ament_index/resource_index/packages
+[1.752s] copying resource/llm_service -> /home/bao/ros2_ws/install/llm_service/share/ament_index/resource_index/packages
+[1.752s] copying package.xml -> /home/bao/ros2_ws/install/llm_service/share/llm_service
+[1.752s] running install_egg_info
+[1.790s] Copying ../../build/llm_service/llm_service.egg-info to /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service-0.0.0-py3.10.egg-info
+[1.791s] running install_scripts
+[1.843s] Installing llm_node script to /home/bao/ros2_ws/install/llm_service/lib/llm_service
+[1.848s] writing list of installed files to '/home/bao/ros2_ws/build/llm_service/install.log'
+[1.879s] Invoked command in '/home/bao/ros2_ws/src/llm_service' returned '0': PYTHONPATH=/home/bao/ros2_ws/build/llm_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/llm_service build --build-base /home/bao/ros2_ws/build/llm_service/build install --record /home/bao/ros2_ws/build/llm_service/install.log --single-version-externally-managed install_data

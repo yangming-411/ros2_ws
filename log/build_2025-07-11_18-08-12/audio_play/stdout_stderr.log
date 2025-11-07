@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/audio_play/audio_play.egg-info/PKG-INFO
+writing dependency_links to ../../build/audio_play/audio_play.egg-info/dependency_links.txt
+writing entry points to ../../build/audio_play/audio_play.egg-info/entry_points.txt
+writing requirements to ../../build/audio_play/audio_play.egg-info/requires.txt
+writing top-level names to ../../build/audio_play/audio_play.egg-info/top_level.txt
+reading manifest file '../../build/audio_play/audio_play.egg-info/SOURCES.txt'
+writing manifest file '../../build/audio_play/audio_play.egg-info/SOURCES.txt'
+running build
+running build_py
+copying audio_play/__init__.py -> /home/bao/ros2_ws/build/audio_play/build/lib/audio_play
+copying audio_play/play_node.py -> /home/bao/ros2_ws/build/audio_play/build/lib/audio_play
+running install
+running install_lib
+running install_data
+copying resource/audio_play -> /home/bao/ros2_ws/install/audio_play/share/ament_index/resource_index/packages
+copying package.xml -> /home/bao/ros2_ws/install/audio_play/share/audio_play
+copying launch/play.launch.py -> /home/bao/ros2_ws/install/audio_play/share/audio_play/launch
+running install_egg_info
+removing '/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages/audio_play-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/audio_play/audio_play.egg-info to /home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages/audio_play-0.0.0-py3.10.egg-info
+running install_scripts
+Installing play_node script to /home/bao/ros2_ws/install/audio_play/lib/audio_play
+writing list of installed files to '/home/bao/ros2_ws/build/audio_play/install.log'

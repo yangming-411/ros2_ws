@@ -1,0 +1,34 @@
+[0.924s] Invoking command in '/home/bao/ros2_ws/src/ai_robot': PS1=(ros2_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/bao/ros2_ws/build/ai_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_robot build --build-base /home/bao/ros2_ws/build/ai_robot/build install --record /home/bao/ros2_ws/build/ai_robot/install.log --single-version-externally-managed install_data
+[1.083s] /home/bao/ros2_venv/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.084s]   warnings.warn(msg)
+[1.199s] running egg_info
+[1.220s] writing ../../build/ai_robot/ai_robot.egg-info/PKG-INFO
+[1.221s] writing dependency_links to ../../build/ai_robot/ai_robot.egg-info/dependency_links.txt
+[1.221s] writing entry points to ../../build/ai_robot/ai_robot.egg-info/entry_points.txt
+[1.222s] writing requirements to ../../build/ai_robot/ai_robot.egg-info/requires.txt
+[1.222s] writing top-level names to ../../build/ai_robot/ai_robot.egg-info/top_level.txt
+[1.266s] reading manifest file '../../build/ai_robot/ai_robot.egg-info/SOURCES.txt'
+[1.268s] writing manifest file '../../build/ai_robot/ai_robot.egg-info/SOURCES.txt'
+[1.268s] running build
+[1.268s] running build_py
+[1.268s] copying ai_robot/llm_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+[1.269s] copying ai_robot/__init__.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+[1.269s] copying ai_robot/tts_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+[1.269s] copying ai_robot/baidu_asr_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+[1.270s] running install
+[1.274s] running install_lib
+[1.295s] copying /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot/llm_node.py -> /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+[1.296s] byte-compiling /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot/llm_node.py to llm_node.cpython-310.pyc
+[1.297s] running install_data
+[1.298s] copying resource/ai_robot -> /home/bao/ros2_ws/install/ai_robot/share/ament_index/resource_index/packages
+[1.298s] copying package.xml -> /home/bao/ros2_ws/install/ai_robot/share/ai_robot
+[1.298s] copying launch/voice_assistant.launch.py -> /home/bao/ros2_ws/install/ai_robot/share/ai_robot/launch
+[1.298s] running install_egg_info
+[1.317s] removing '/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[1.317s] Copying ../../build/ai_robot/ai_robot.egg-info to /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot-0.0.0-py3.10.egg-info
+[1.318s] running install_scripts
+[1.357s] Installing baidu_asr_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+[1.357s] Installing llm_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+[1.357s] Installing tts_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+[1.358s] writing list of installed files to '/home/bao/ros2_ws/build/ai_robot/install.log'
+[1.380s] Invoked command in '/home/bao/ros2_ws/src/ai_robot' returned '0': PS1=(ros2_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/bao/ros2_ws/build/ai_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_robot build --build-base /home/bao/ros2_ws/build/ai_robot/build install --record /home/bao/ros2_ws/build/ai_robot/install.log --single-version-externally-managed install_data

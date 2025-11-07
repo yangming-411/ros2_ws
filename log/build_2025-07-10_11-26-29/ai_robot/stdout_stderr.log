@@ -1,0 +1,43 @@
+/home/bao/ros2_venv/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+creating ../../build/ai_robot/ai_robot.egg-info
+writing ../../build/ai_robot/ai_robot.egg-info/PKG-INFO
+writing dependency_links to ../../build/ai_robot/ai_robot.egg-info/dependency_links.txt
+writing entry points to ../../build/ai_robot/ai_robot.egg-info/entry_points.txt
+writing requirements to ../../build/ai_robot/ai_robot.egg-info/requires.txt
+writing top-level names to ../../build/ai_robot/ai_robot.egg-info/top_level.txt
+writing manifest file '../../build/ai_robot/ai_robot.egg-info/SOURCES.txt'
+reading manifest file '../../build/ai_robot/ai_robot.egg-info/SOURCES.txt'
+writing manifest file '../../build/ai_robot/ai_robot.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+copying ai_robot/llm_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+copying ai_robot/__init__.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+copying ai_robot/tts_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+copying ai_robot/baidu_asr_node.py -> /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot
+running install
+running install_lib
+creating /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+copying /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot/llm_node.py -> /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+copying /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot/__init__.py -> /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+copying /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot/tts_node.py -> /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+copying /home/bao/ros2_ws/build/ai_robot/build/lib/ai_robot/baidu_asr_node.py -> /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot
+byte-compiling /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot/llm_node.py to llm_node.cpython-310.pyc
+byte-compiling /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot/tts_node.py to tts_node.cpython-310.pyc
+byte-compiling /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot/baidu_asr_node.py to baidu_asr_node.cpython-310.pyc
+running install_data
+creating /home/bao/ros2_ws/install/ai_robot/share/ament_index/resource_index/packages
+copying resource/ai_robot -> /home/bao/ros2_ws/install/ai_robot/share/ament_index/resource_index/packages
+copying package.xml -> /home/bao/ros2_ws/install/ai_robot/share/ai_robot
+creating /home/bao/ros2_ws/install/ai_robot/share/ai_robot/launch
+copying launch/voice_assistant.launch.py -> /home/bao/ros2_ws/install/ai_robot/share/ai_robot/launch
+running install_egg_info
+Copying ../../build/ai_robot/ai_robot.egg-info to /home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages/ai_robot-0.0.0-py3.10.egg-info
+running install_scripts
+Installing baidu_asr_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+Installing llm_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+Installing tts_node script to /home/bao/ros2_ws/install/ai_robot/lib/ai_robot
+writing list of installed files to '/home/bao/ros2_ws/build/ai_robot/install.log'

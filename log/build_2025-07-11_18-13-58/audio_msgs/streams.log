@@ -1,0 +1,144 @@
+[0.017s] Invoking command in '/home/bao/ros2_ws/build/audio_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --build /home/bao/ros2_ws/build/audio_msgs -- -j4 -l4
+[0.094s] [  3%] Built target audio_msgs__cpp
+[0.096s] [ 12%] Built target audio_msgs__rosidl_generator_c
+[0.103s] [ 12%] Built target ament_cmake_python_copy_audio_msgs
+[0.135s] [ 22%] Built target audio_msgs__rosidl_typesupport_cpp
+[0.140s] [ 32%] Built target audio_msgs__rosidl_typesupport_introspection_cpp
+[0.143s] [ 41%] Built target audio_msgs__rosidl_typesupport_fastrtps_cpp
+[0.151s] [ 51%] Built target audio_msgs__rosidl_typesupport_fastrtps_c
+[0.170s] [ 61%] Built target audio_msgs__rosidl_typesupport_introspection_c
+[0.173s] [ 70%] Built target audio_msgs__rosidl_typesupport_c
+[0.194s] [ 70%] Built target audio_msgs
+[0.220s] [ 74%] Built target audio_msgs__py
+[0.249s] [ 80%] Built target audio_msgs__rosidl_generator_py
+[0.284s] [ 87%] Built target audio_msgs__rosidl_typesupport_introspection_c__pyext
+[0.288s] [ 93%] Built target audio_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.294s] [100%] Built target audio_msgs__rosidl_typesupport_c__pyext
+[0.357s] running egg_info
+[0.373s] writing audio_msgs.egg-info/PKG-INFO
+[0.373s] writing dependency_links to audio_msgs.egg-info/dependency_links.txt
+[0.373s] writing top-level names to audio_msgs.egg-info/top_level.txt
+[0.420s] reading manifest file 'audio_msgs.egg-info/SOURCES.txt'
+[0.421s] writing manifest file 'audio_msgs.egg-info/SOURCES.txt'
+[0.453s] [100%] Built target ament_cmake_python_build_audio_msgs_egg
+[0.470s] Invoked command in '/home/bao/ros2_ws/build/audio_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --build /home/bao/ros2_ws/build/audio_msgs -- -j4 -l4
+[0.483s] Invoking command in '/home/bao/ros2_ws/build/audio_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --install /home/bao/ros2_ws/build/audio_msgs
+[0.493s] -- Install configuration: ""
+[0.493s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/ament_index/resource_index/rosidl_interfaces/audio_msgs
+[0.493s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.493s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.493s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/audio_data.h
+[0.493s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__struct.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__functions.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__type_support.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__functions.c
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/library_path.sh
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/library_path.dsv
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_generator_c.so
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__rosidl_typesupport_fastrtps_c.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_fastrtps_c.so
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.496s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__rosidl_typesupport_introspection_c.h
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__type_support.c
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_introspection_c.so
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_c.so
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/audio_data.hpp
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__type_support.hpp
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__struct.hpp
+[0.497s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__builder.hpp
+[0.498s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__traits.hpp
+[0.498s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__rosidl_typesupport_fastrtps_cpp.hpp
+[0.499s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/dds_fastrtps
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__type_support.cpp
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/include/audio_msgs/audio_msgs/msg/detail/audio_data__rosidl_typesupport_introspection_cpp.hpp
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_introspection_cpp.so
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_typesupport_cpp.so
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/pythonpath.sh
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/pythonpath.dsv
+[0.500s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs-0.0.0-py3.10.egg-info
+[0.500s] -- Installing: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.500s] -- Installing: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[0.501s] -- Installing: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.501s] -- Installing: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/__init__.py
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/_audio_msgs_s.ep.rosidl_typesupport_c.c
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/_audio_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/_audio_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.501s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/msg
+[0.502s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/msg/__init__.py
+[0.502s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/msg/_audio_data_s.c
+[0.502s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/msg/_audio_data.py
+[0.502s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.502s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/libaudio_msgs__rosidl_generator_py.so
+[0.538s] Listing '/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs'...
+[0.538s] Listing '/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/msg'...
+[0.543s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.544s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.545s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages/audio_msgs/audio_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.546s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/lib/libaudio_msgs__rosidl_generator_py.so
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/msg/AudioData.idl
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/msg/AudioData.msg
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/ament_index/resource_index/package_run_dependencies/audio_msgs
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/ament_index/resource_index/parent_prefix_path/audio_msgs
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/ament_prefix_path.sh
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/ament_prefix_path.dsv
+[0.550s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/path.sh
+[0.551s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/environment/path.dsv
+[0.551s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/local_setup.bash
+[0.552s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/local_setup.sh
+[0.552s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/local_setup.zsh
+[0.552s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/local_setup.dsv
+[0.553s] -- Installing: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.dsv
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/ament_index/resource_index/packages/audio_msgs
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_generator_cExport.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_generator_cExport-noconfig.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_cExport.cmake
+[0.553s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_generator_cppExport.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_cppExport.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_generator_pyExport.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/export_audio_msgs__rosidl_generator_pyExport-noconfig.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/rosidl_cmake-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.554s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.555s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgsConfig.cmake
+[0.555s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/cmake/audio_msgsConfig-version.cmake
+[0.555s] -- Up-to-date: /home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.xml
+[0.560s] Invoked command in '/home/bao/ros2_ws/build/audio_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --install /home/bao/ros2_ws/build/audio_msgs

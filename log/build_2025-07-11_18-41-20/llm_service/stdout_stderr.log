@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/llm_service/llm_service.egg-info/PKG-INFO
+writing dependency_links to ../../build/llm_service/llm_service.egg-info/dependency_links.txt
+writing entry points to ../../build/llm_service/llm_service.egg-info/entry_points.txt
+writing requirements to ../../build/llm_service/llm_service.egg-info/requires.txt
+writing top-level names to ../../build/llm_service/llm_service.egg-info/top_level.txt
+reading manifest file '../../build/llm_service/llm_service.egg-info/SOURCES.txt'
+writing manifest file '../../build/llm_service/llm_service.egg-info/SOURCES.txt'
+running build
+running build_py
+copying llm_service/llm_node.py -> /home/bao/ros2_ws/build/llm_service/build/lib/llm_service
+copying llm_service/__init__.py -> /home/bao/ros2_ws/build/llm_service/build/lib/llm_service
+running install
+running install_lib
+running install_data
+copying resource/llm_service -> /home/bao/ros2_ws/install/llm_service/share/ament_index/resource_index/packages
+copying package.xml -> /home/bao/ros2_ws/install/llm_service/share/llm_service
+running install_egg_info
+removing '/home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/llm_service/llm_service.egg-info to /home/bao/ros2_ws/install/llm_service/lib/python3.10/site-packages/llm_service-0.0.0-py3.10.egg-info
+running install_scripts
+Installing llm_node script to /home/bao/ros2_ws/install/llm_service/lib/llm_service
+writing list of installed files to '/home/bao/ros2_ws/build/llm_service/install.log'

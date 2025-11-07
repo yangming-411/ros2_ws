@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: tts_service
+Version: 0.0.0
+Summary: ROS2节点，用于连接百度TTS服务
+Maintainer: bao
+Maintainer-email: bao@todo.todo
+License: Apache License 2.0
+Requires-Dist: setuptools
+Requires-Dist: rclpy
+Requires-Dist: std_msgs
+Requires-Dist: audio_msgs
+Requires-Dist: requests
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: summary

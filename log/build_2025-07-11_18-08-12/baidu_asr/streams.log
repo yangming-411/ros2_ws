@@ -1,0 +1,35 @@
+[1.481s] Invoking command in '/home/bao/ros2_ws/src/baidu_asr': PYTHONPATH=/home/bao/ros2_ws/build/baidu_asr/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/baidu_asr build --build-base /home/bao/ros2_ws/build/baidu_asr/build install --record /home/bao/ros2_ws/build/baidu_asr/install.log --single-version-externally-managed install_data
+[1.819s] /home/bao/ros2_venv/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.819s]   warnings.warn(msg)
+[2.082s] running egg_info
+[2.118s] creating ../../build/baidu_asr/baidu_asr.egg-info
+[2.119s] writing ../../build/baidu_asr/baidu_asr.egg-info/PKG-INFO
+[2.123s] writing dependency_links to ../../build/baidu_asr/baidu_asr.egg-info/dependency_links.txt
+[2.123s] writing entry points to ../../build/baidu_asr/baidu_asr.egg-info/entry_points.txt
+[2.124s] writing requirements to ../../build/baidu_asr/baidu_asr.egg-info/requires.txt
+[2.124s] writing top-level names to ../../build/baidu_asr/baidu_asr.egg-info/top_level.txt
+[2.124s] writing manifest file '../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt'
+[2.215s] reading manifest file '../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt'
+[2.220s] writing manifest file '../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt'
+[2.221s] running build
+[2.221s] running build_py
+[2.223s] creating /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr
+[2.224s] copying baidu_asr/__init__.py -> /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr
+[2.224s] copying baidu_asr/baidu_asr_node.py -> /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr
+[2.224s] running install
+[2.236s] running install_lib
+[2.263s] creating /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr
+[2.263s] copying /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr/__init__.py -> /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr
+[2.263s] copying /home/bao/ros2_ws/build/baidu_asr/build/lib/baidu_asr/baidu_asr_node.py -> /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr
+[2.266s] byte-compiling /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr/__init__.py to __init__.cpython-310.pyc
+[2.266s] byte-compiling /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr/baidu_asr_node.py to baidu_asr_node.cpython-310.pyc
+[2.266s] running install_data
+[2.266s] creating /home/bao/ros2_ws/install/baidu_asr/share/ament_index/resource_index/packages
+[2.267s] copying resource/baidu_asr -> /home/bao/ros2_ws/install/baidu_asr/share/ament_index/resource_index/packages
+[2.267s] copying package.xml -> /home/bao/ros2_ws/install/baidu_asr/share/baidu_asr
+[2.267s] running install_egg_info
+[2.288s] Copying ../../build/baidu_asr/baidu_asr.egg-info to /home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages/baidu_asr-0.0.1-py3.10.egg-info
+[2.289s] running install_scripts
+[2.353s] Installing baidu_asr_node script to /home/bao/ros2_ws/install/baidu_asr/lib/baidu_asr
+[2.357s] writing list of installed files to '/home/bao/ros2_ws/build/baidu_asr/install.log'
+[2.380s] Invoked command in '/home/bao/ros2_ws/src/baidu_asr' returned '0': PYTHONPATH=/home/bao/ros2_ws/build/baidu_asr/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/baidu_asr/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/baidu_asr build --build-base /home/bao/ros2_ws/build/baidu_asr/build install --record /home/bao/ros2_ws/build/baidu_asr/install.log --single-version-externally-managed install_data

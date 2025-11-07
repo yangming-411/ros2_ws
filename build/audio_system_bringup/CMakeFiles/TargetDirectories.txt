@@ -1,0 +1,9 @@
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/uninstall.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/audio_system_bringup_uninstall.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/test.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/edit_cache.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/rebuild_cache.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/list_install_components.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/install.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/install/local.dir
+/home/bao/ros2_ws/build/audio_system_bringup/CMakeFiles/install/strip.dir

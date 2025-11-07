@@ -1,0 +1,17 @@
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/launch/robot_audio.launch.py
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/launch/pc_processing.launch.py
+/home/bao/ros2_ws/install/audio_system_bringup/share/ament_index/resource_index/package_run_dependencies/audio_system_bringup
+/home/bao/ros2_ws/install/audio_system_bringup/share/ament_index/resource_index/parent_prefix_path/audio_system_bringup
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/environment/ament_prefix_path.sh
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/environment/ament_prefix_path.dsv
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/environment/path.sh
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/environment/path.dsv
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/local_setup.bash
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/local_setup.sh
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/local_setup.zsh
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/local_setup.dsv
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/package.dsv
+/home/bao/ros2_ws/install/audio_system_bringup/share/ament_index/resource_index/packages/audio_system_bringup
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/cmake/audio_system_bringupConfig.cmake
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/cmake/audio_system_bringupConfig-version.cmake
+/home/bao/ros2_ws/install/audio_system_bringup/share/audio_system_bringup/package.xml

@@ -1,0 +1,6 @@
+source;share/audio_play/hook/pythonpath.ps1
+source;share/audio_play/hook/pythonpath.dsv
+source;share/audio_play/hook/pythonpath.sh
+source;share/audio_play/hook/ament_prefix_path.ps1
+source;share/audio_play/hook/ament_prefix_path.dsv
+source;share/audio_play/hook/ament_prefix_path.sh

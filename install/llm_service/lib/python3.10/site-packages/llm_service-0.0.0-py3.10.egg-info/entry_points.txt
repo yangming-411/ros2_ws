@@ -1,0 +1,2 @@
+[console_scripts]
+llm_node = llm_service.llm_node:main

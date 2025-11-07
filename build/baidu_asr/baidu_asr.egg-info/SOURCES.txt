@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/baidu_asr/baidu_asr.egg-info/PKG-INFO
+../../build/baidu_asr/baidu_asr.egg-info/SOURCES.txt
+../../build/baidu_asr/baidu_asr.egg-info/dependency_links.txt
+../../build/baidu_asr/baidu_asr.egg-info/entry_points.txt
+../../build/baidu_asr/baidu_asr.egg-info/requires.txt
+../../build/baidu_asr/baidu_asr.egg-info/top_level.txt
+../../build/baidu_asr/baidu_asr.egg-info/zip-safe
+baidu_asr/__init__.py
+baidu_asr/baidu_asr_node.py
+resource/baidu_asr
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

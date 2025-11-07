@@ -1,0 +1,5 @@
+setuptools
+rclpy
+audio_msgs
+baidu-aip
+requests

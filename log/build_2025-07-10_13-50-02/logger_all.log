@@ -1,0 +1,308 @@
+[0.101s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.101s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x774fc71449a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x774fc7295960>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x774fc7295960>>)
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.130s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/bao/ros2_ws'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ai_robot) by extension 'ros'
+[0.153s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ai_robot' with type 'ros.ament_python' and name 'ai_robot'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_msgs) by extension 'ros'
+[0.154s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audio_msgs' with type 'ros.ament_cmake' and name 'audio_msgs'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_play) by extension 'ros'
+[0.156s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audio_play' with type 'ros.ament_python' and name 'audio_play'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/audio_record) by extension 'ros'
+[0.156s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audio_record' with type 'ros.ament_python' and name 'audio_record'
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.192s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/bao/ros2_ws/install
+[0.193s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 12 installed packages in /home/bao/dev_ws/install
+[0.195s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 334 installed packages in /opt/ros/humble
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'ai_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'ai_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bao/ros2_ws/build/ai_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bao/ros2_ws/install/ai_robot', 'merge_install': False, 'path': '/home/bao/ros2_ws/src/ai_robot', 'symlink_install': False, 'test_result_base': None}
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_target' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.237s] DEBUG:colcon.colcon_core.verb:Building package 'audio_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bao/ros2_ws/build/audio_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bao/ros2_ws/install/audio_msgs', 'merge_install': False, 'path': '/home/bao/ros2_ws/src/audio_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_target' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_play' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'audio_play' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bao/ros2_ws/build/audio_play', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bao/ros2_ws/install/audio_play', 'merge_install': False, 'path': '/home/bao/ros2_ws/src/audio_play', 'symlink_install': False, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'audio_record' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'audio_record' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bao/ros2_ws/build/audio_record', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bao/ros2_ws/install/audio_record', 'merge_install': False, 'path': '/home/bao/ros2_ws/src/audio_record', 'symlink_install': False, 'test_result_base': None}
+[0.238s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.240s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.240s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bao/ros2_ws/src/audio_msgs' with build type 'ament_cmake'
+[0.240s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bao/ros2_ws/src/audio_msgs'
+[0.242s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.242s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.242s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.246s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bao/ros2_ws/src/ai_robot' with build type 'ament_python'
+[0.246s] Level 1:colcon.colcon_core.shell:create_environment_hook('ai_robot', 'ament_prefix_path')
+[0.247s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/ament_prefix_path.ps1'
+[0.247s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/ament_prefix_path.dsv'
+[0.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/ament_prefix_path.sh'
+[0.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.270s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bao/ros2_ws/build/audio_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --build /home/bao/ros2_ws/build/audio_msgs -- -j4 -l4
+[0.645s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bao/ros2_ws/src/ai_robot'
+[0.645s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.645s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.897s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bao/ros2_ws/build/audio_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --build /home/bao/ros2_ws/build/audio_msgs -- -j4 -l4
+[0.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bao/ros2_ws/build/audio_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --install /home/bao/ros2_ws/build/audio_msgs
+[0.994s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audio_msgs)
+[1.000s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs' for CMake module files
+[1.000s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs' for CMake config files
+[1.001s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'cmake_prefix_path')
+[1.001s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.ps1'
+[1.002s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.dsv'
+[1.002s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.sh'
+[1.006s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib'
+[1.006s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'ld_library_path_lib')
+[1.006s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.ps1'
+[1.007s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.dsv'
+[1.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.sh'
+[1.008s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/bin'
+[1.008s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib/pkgconfig/audio_msgs.pc'
+[1.008s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages'
+[1.008s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'pythonpath')
+[1.010s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.ps1'
+[1.010s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bao/ros2_ws/build/audio_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bao/ros2_ws/install/audio_record:/home/bao/ros2_ws/install/audio_play:/home/bao/ros2_ws/install/ai_robot:/home/bao/dev_ws/install/originbot_viz:/home/bao/dev_ws/install/originbot_demo:/home/bao/dev_ws/install/originbot_gazebo_harmonic:/home/bao/dev_ws/install/originbot_gazebo_fortress:/home/bao/dev_ws/install/originbot_gazebo:/home/bao/dev_ws/install/originbot_description:/home/bao/dev_ws/install/line_follower_model:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/cmake --install /home/bao/ros2_ws/build/audio_msgs
+[1.012s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.dsv'
+[1.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.sh'
+[1.014s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/bin'
+[1.015s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.ps1'
+[1.015s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.dsv'
+[1.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.sh'
+[1.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.bash'
+[1.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.zsh'
+[1.018s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bao/ros2_ws/install/audio_msgs/share/colcon-core/packages/audio_msgs)
+[1.019s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audio_msgs)
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs' for CMake module files
+[1.020s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs' for CMake config files
+[1.020s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'cmake_prefix_path')
+[1.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.ps1'
+[1.021s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.dsv'
+[1.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/cmake_prefix_path.sh'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib'
+[1.022s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'ld_library_path_lib')
+[1.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.ps1'
+[1.023s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.dsv'
+[1.023s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/ld_library_path_lib.sh'
+[1.023s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/bin'
+[1.023s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib/pkgconfig/audio_msgs.pc'
+[1.024s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages'
+[1.024s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_msgs', 'pythonpath')
+[1.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.ps1'
+[1.024s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.dsv'
+[1.025s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/hook/pythonpath.sh'
+[1.025s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_msgs/bin'
+[1.026s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.ps1'
+[1.026s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.dsv'
+[1.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.sh'
+[1.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.bash'
+[1.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_msgs/share/audio_msgs/package.zsh'
+[1.028s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bao/ros2_ws/install/audio_msgs/share/colcon-core/packages/audio_msgs)
+[1.029s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bao/ros2_ws/src/audio_play' with build type 'ament_python'
+[1.030s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_play', 'ament_prefix_path')
+[1.030s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/ament_prefix_path.ps1'
+[1.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/ament_prefix_path.dsv'
+[1.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/ament_prefix_path.sh'
+[1.033s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.033s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.040s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bao/ros2_ws/src/audio_record' with build type 'ament_python'
+[1.040s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_record', 'ament_prefix_path')
+[1.040s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/ament_prefix_path.ps1'
+[1.041s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/ament_prefix_path.dsv'
+[1.041s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/ament_prefix_path.sh'
+[1.042s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.042s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.295s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bao/ros2_ws/src/audio_play'
+[1.295s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.295s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.484s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bao/ros2_ws/src/audio_record'
+[1.485s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.485s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bao/ros2_ws/src/ai_robot': PYTHONPATH=/home/bao/ros2_ws/build/ai_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_robot build --build-base /home/bao/ros2_ws/build/ai_robot/build install --record /home/bao/ros2_ws/build/ai_robot/install.log --single-version-externally-managed install_data
+[1.991s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot' for CMake module files
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot' for CMake config files
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot/lib'
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot/bin'
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot/lib/pkgconfig/ai_robot.pc'
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages'
+[1.993s] Level 1:colcon.colcon_core.shell:create_environment_hook('ai_robot', 'pythonpath')
+[1.993s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/pythonpath.ps1'
+[1.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bao/ros2_ws/src/ai_robot' returned '0': PYTHONPATH=/home/bao/ros2_ws/build/ai_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_robot build --build-base /home/bao/ros2_ws/build/ai_robot/build install --record /home/bao/ros2_ws/build/ai_robot/install.log --single-version-externally-managed install_data
+[1.995s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/pythonpath.dsv'
+[1.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/hook/pythonpath.sh'
+[1.996s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/ai_robot/bin'
+[1.996s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ai_robot)
+[1.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/package.ps1'
+[1.997s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/package.dsv'
+[1.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/package.sh'
+[1.999s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/package.bash'
+[1.999s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/ai_robot/share/ai_robot/package.zsh'
+[2.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bao/ros2_ws/install/ai_robot/share/colcon-core/packages/ai_robot)
+[2.067s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bao/ros2_ws/src/audio_play': PYTHONPATH=/home/bao/ros2_ws/build/audio_play/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/audio_play build --build-base /home/bao/ros2_ws/build/audio_play/build install --record /home/bao/ros2_ws/build/audio_play/install.log --single-version-externally-managed install_data
+[2.112s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bao/ros2_ws/src/audio_record': PYTHONPATH=/home/bao/ros2_ws/build/audio_record/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/audio_record build --build-base /home/bao/ros2_ws/build/audio_record/build install --record /home/bao/ros2_ws/build/audio_record/install.log --single-version-externally-managed install_data
+[2.536s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play' for CMake module files
+[2.537s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bao/ros2_ws/src/audio_play' returned '0': PYTHONPATH=/home/bao/ros2_ws/build/audio_play/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/audio_play build --build-base /home/bao/ros2_ws/build/audio_play/build install --record /home/bao/ros2_ws/build/audio_play/install.log --single-version-externally-managed install_data
+[2.537s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play' for CMake config files
+[2.538s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play/lib'
+[2.538s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play/bin'
+[2.538s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play/lib/pkgconfig/audio_play.pc'
+[2.538s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages'
+[2.538s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_play', 'pythonpath')
+[2.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/pythonpath.ps1'
+[2.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/pythonpath.dsv'
+[2.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_play/share/audio_play/hook/pythonpath.sh'
+[2.540s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_play/bin'
+[2.540s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audio_play)
+[2.541s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_play/share/audio_play/package.ps1'
+[2.541s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bao/ros2_ws/install/audio_play/share/audio_play/package.dsv'
+[2.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_play/share/audio_play/package.sh'
+[2.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_play/share/audio_play/package.bash'
+[2.543s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_play/share/audio_play/package.zsh'
+[2.543s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bao/ros2_ws/install/audio_play/share/colcon-core/packages/audio_play)
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record' for CMake module files
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record' for CMake config files
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record/lib'
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record/bin'
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record/lib/pkgconfig/audio_record.pc'
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages'
+[2.609s] Level 1:colcon.colcon_core.shell:create_environment_hook('audio_record', 'pythonpath')
+[2.610s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/pythonpath.ps1'
+[2.611s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/pythonpath.dsv'
+[2.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bao/ros2_ws/install/audio_record/share/audio_record/hook/pythonpath.sh'
+[2.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bao/ros2_ws/src/audio_record' returned '0': PYTHONPATH=/home/bao/ros2_ws/build/audio_record/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_msgs/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_venv/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages:/home/bao/ros2_ws/install/audio_play/lib/python3.10/site-packages:/home/bao/ros2_ws/install/ai_robot/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/bao/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/bao/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/bao/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages VIRTUAL_ENV_PROMPT=(ros2_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/audio_record build --build-base /home/bao/ros2_ws/build/audio_record/build install --record /home/bao/ros2_ws/build/audio_record/install.log --single-version-externally-managed install_data
+[2.612s] Level 1:colcon.colcon_core.environment:checking '/home/bao/ros2_ws/install/audio_record/bin'
+[2.612s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audio_record)
+[2.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_record/share/audio_record/package.ps1'
+[2.614s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bao/ros2_ws/install/audio_record/share/audio_record/package.dsv'
+[2.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_record/share/audio_record/package.sh'
+[2.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_record/share/audio_record/package.bash'
+[2.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/bao/ros2_ws/install/audio_record/share/audio_record/package.zsh'
+[2.616s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bao/ros2_ws/install/audio_record/share/colcon-core/packages/audio_record)
+[2.617s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.617s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.617s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.617s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.623s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.623s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.623s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.638s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.638s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bao/ros2_ws/install/local_setup.ps1'
+[2.639s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bao/ros2_ws/install/_local_setup_util_ps1.py'
+[2.640s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bao/ros2_ws/install/setup.ps1'
+[2.642s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bao/ros2_ws/install/local_setup.sh'
+[2.642s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bao/ros2_ws/install/_local_setup_util_sh.py'
+[2.643s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bao/ros2_ws/install/setup.sh'
+[2.645s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bao/ros2_ws/install/local_setup.bash'
+[2.645s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bao/ros2_ws/install/setup.bash'
+[2.647s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bao/ros2_ws/install/local_setup.zsh'
+[2.647s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bao/ros2_ws/install/setup.zsh'

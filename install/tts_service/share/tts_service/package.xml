@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>tts_service</name>
+  <version>0.1.0</version>
+  <!-- 更新包描述，说明功能 -->
+  <description>ROS2 service node for Baidu Text-to-Speech (TTS), which converts text to audio using Baidu TTS API</description>
+  <maintainer email="bao@todo.todo">bao</maintainer>
+  <!-- 指定许可证，与setup.py保持一致 -->
+  <license>Apache-2.0</license>
+
+  <!-- 构建工具依赖：使用ament_python构建Python包 -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- 运行时依赖：节点运行所需的ROS2包 -->
+  <exec_depend>rclpy</exec_depend> <!-- ROS2 Python客户端库 -->
+  <exec_depend>std_msgs</exec_depend> <!-- 标准消息类型（String） -->
+  <exec_depend>audio_msgs</exec_depend> <!-- 音频消息类型（AudioData） -->
+
+  <!-- 测试依赖（保持原有的） -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

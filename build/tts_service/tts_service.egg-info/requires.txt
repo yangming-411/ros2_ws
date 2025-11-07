@@ -1,0 +1,8 @@
+setuptools
+rclpy
+std_msgs
+audio_msgs
+requests
+
+[test]
+pytest

@@ -1,0 +1,35 @@
+/home/bao/ros2_venv/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+creating ../../build/audio_record/audio_record.egg-info
+writing ../../build/audio_record/audio_record.egg-info/PKG-INFO
+writing dependency_links to ../../build/audio_record/audio_record.egg-info/dependency_links.txt
+writing entry points to ../../build/audio_record/audio_record.egg-info/entry_points.txt
+writing requirements to ../../build/audio_record/audio_record.egg-info/requires.txt
+writing top-level names to ../../build/audio_record/audio_record.egg-info/top_level.txt
+writing manifest file '../../build/audio_record/audio_record.egg-info/SOURCES.txt'
+reading manifest file '../../build/audio_record/audio_record.egg-info/SOURCES.txt'
+writing manifest file '../../build/audio_record/audio_record.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bao/ros2_ws/build/audio_record/build/lib/audio_record
+copying audio_record/__init__.py -> /home/bao/ros2_ws/build/audio_record/build/lib/audio_record
+copying audio_record/record_node.py -> /home/bao/ros2_ws/build/audio_record/build/lib/audio_record
+running install
+running install_lib
+creating /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record
+copying /home/bao/ros2_ws/build/audio_record/build/lib/audio_record/__init__.py -> /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record
+copying /home/bao/ros2_ws/build/audio_record/build/lib/audio_record/record_node.py -> /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record
+byte-compiling /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record/record_node.py to record_node.cpython-310.pyc
+running install_data
+creating /home/bao/ros2_ws/install/audio_record/share/ament_index/resource_index/packages
+copying resource/audio_record -> /home/bao/ros2_ws/install/audio_record/share/ament_index/resource_index/packages
+copying package.xml -> /home/bao/ros2_ws/install/audio_record/share/audio_record
+creating /home/bao/ros2_ws/install/audio_record/share/audio_record/launch
+copying launch/record.launch.py -> /home/bao/ros2_ws/install/audio_record/share/audio_record/launch
+running install_egg_info
+Copying ../../build/audio_record/audio_record.egg-info to /home/bao/ros2_ws/install/audio_record/lib/python3.10/site-packages/audio_record-0.0.0-py3.10.egg-info
+running install_scripts
+Installing record_node script to /home/bao/ros2_ws/install/audio_record/lib/audio_record
+writing list of installed files to '/home/bao/ros2_ws/build/audio_record/install.log'

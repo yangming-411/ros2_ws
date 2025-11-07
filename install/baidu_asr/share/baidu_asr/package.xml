@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <!-- 1. 包基本信息（必填） -->
+  <name>baidu_asr</name>
+  <version>0.1.0</version>  <!-- 版本号（遵循语义化版本） -->
+  <description>百度语音识别(ASR)功能模块，订阅音频数据并发布识别文本结果</description>  <!-- 详细描述 -->
+  <maintainer email="bao@example.com">bao</maintainer>  <!-- 维护者信息（替换为你的邮箱） -->
+  <license>Apache-2.0</license>  <!-- 许可证（常用Apache 2.0） -->
+
+  <!-- 2. 核心依赖（根据代码功能添加） -->
+  <!-- ROS2 Python客户端库（代码中使用rclpy） -->
+  <depend>rclpy</depend>
+  
+  <!-- 音频消息类型（订阅audio_msgs/AudioData） -->
+  <depend>audio_msgs</depend>
+  
+  <!-- 标准字符串消息（发布std_msgs/String） -->
+  <depend>std_msgs</depend>
+  
+  <!-- 百度API Python库（代码中使用AipSpeech） -->
+  <exec_depend>baidu-aip</exec_depend>
+  
+  <!-- 音频处理库（代码中使用numpy处理音频数据） -->
+  <exec_depend>numpy</exec_depend>
+
+  <!-- 3. 测试依赖（保持默认，可选） -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <!-- 4. 构建类型导出（必填，与build_type一致） -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
